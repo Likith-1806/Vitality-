@@ -1,0 +1,14 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/symbiot/src_full_system/aes_sbox.v" into library work
+INFO: [VRFC 10-311] analyzing module aes_sbox
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/symbiot/src_full_system/aes_inv_sbox.v" into library work
+INFO: [VRFC 10-311] analyzing module aes_inv_sbox
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/symbiot/src_full_system/aes_core.v" into library work
+INFO: [VRFC 10-311] analyzing module aes_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/symbiot/src_full_system/aes_decrypt.v" into library work
+INFO: [VRFC 10-311] analyzing module aes_decrypt
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/symbiot/src_full_system/uart_tx.v" into library work
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/symbiot/src_full_system/top_wrapper.v" into library work
+INFO: [VRFC 10-311] analyzing module top_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/symbiot/src_full_system/tb_aes.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_aes
